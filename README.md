@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[GenTech Agent Kit](https://github.com/ProtoJay4789/genTech-agent-kit)** - MCP server with 16 paid endpoints across DeFi intelligence, gaming, NFTs, token security, price monitoring, shipping tracking, and agent discovery. Payments via x402 USDC on Base, Solana, Arbitrum, BNB. Includes BlockRun MCP integration for DeFi data, DEX prices, token analytics, video/music generation, and Polymarket trading.
 
 ## Clients
 
